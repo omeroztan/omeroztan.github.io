@@ -4,12 +4,12 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#f4f2ec" />
-    <meta name="description" content="Four projects by Omer Oztan across applied AI, software, and data: a grant-funding finder, document assistant, support-routing demo, and electricity-market platform." />
+    <meta name="description" content="Five projects by Omer Oztan across applied AI, software, and data: production planning, a grant-funding finder, a document assistant, support routing, and electricity-market data." />
     <title>Omer Oztan — Projects</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=project-index-4" />
+    <link rel="stylesheet" href="styles.css?v=project-index-5" />
   </head>
   <body>
     <header class="site-header">
@@ -70,8 +70,20 @@
               </div>
             </div>
           </article>
-          <article class="project-index-item grant-finder-index">
+          <article class="project-index-item benchline-index">
             <span class="project-index-number">04</span>
+            <div class="project-index-copy">
+              <span class="project-index-type">PRODUCTION PLANNING / OPTIMIZATION</span>
+              <h2>Benchline Production Planner</h2>
+              <p>Schedule workshop orders across machines and compare time, energy-cost, and CO₂ objectives.</p>
+              <div class="project-index-links">
+                <a href="#benchline">Explore project <span aria-hidden="true">↓</span></a>
+                <a href="https://benchline.oztanomer.com" target="_blank" rel="noreferrer">Open live planner <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="project-index-item grant-finder-index">
+            <span class="project-index-number">05</span>
             <div class="project-index-copy">
               <span class="project-index-type">PUBLIC DATA + AI-ASSISTED SEARCH</span>
               <h2>FörderFinder</h2>
@@ -91,7 +103,7 @@
           <div class="section-heading">
             <p class="eyebrow">01 — SELECTED PROJECTS</p>
             <h2>Useful systems,<br />made inspectable.</h2>
-            <p>Four independent projects across applied AI, data engineering, and user-facing software. Each makes its workflow and evidence inspectable.</p>
+            <p>Five independent projects across applied AI, optimization, data engineering, and user-facing software. Each makes its workflow and evidence inspectable.</p>
           </div>
 
           <article class="project-card knowledge-card" id="company-knowledge">
@@ -186,9 +198,36 @@
             <div><span class="detail-number">02</span><h4>Transform and validate</h4><p>Python standardizes the Silver datasets; dbt and DuckDB build the hourly fact table and run data checks; Python produces daily and negative-price marts.</p></div>
             <div><span class="detail-number">03</span><h4>Evaluate load forecasts</h4><p>The Forecast Lab compares rolling historical predictions with actual grid load. The experiments are exploratory, not operational forecasts or trading signals.</p></div>
           </div>
+          <article class="project-card benchline-card" id="benchline">
+            <div class="project-main">
+              <div class="project-kicker"><span>PROJECT 04</span><span>PRODUCTION / OPTIMIZATION / ENERGY</span></div>
+              <h3>Benchline<br />Production Planner</h3>
+              <p class="project-intro">A production-planning demo for a furniture workshop. Load sample orders or a CSV, set the planning objective and operating constraints, then inspect how operations are scheduled across shared machines.</p>
+              <div class="project-tags"><span>Job-shop scheduling</span><span>CP-SAT</span><span>Python</span><span>React</span><span>Docker</span></div>
+              <div class="project-links">
+                <a class="button button-coral" href="https://benchline.oztanomer.com" target="_blank" rel="noreferrer">Try the live planner <span aria-hidden="true">↗</span></a>
+              </div>
+              <p class="fiction-note"><span>ESTIMATES</span> Energy cost and CO₂ depend on grid forecasts and illustrative machine-power values. Forecast coverage can vary.</p>
+            </div>
+            <div class="project-side benchline-side">
+              <div class="benchline-diagram">
+                <div class="route-diagram-head"><span>SCHEDULE SNAPSHOT</span><span>CP-SAT</span></div>
+                <div class="benchline-axis"><span>MACHINE</span><span>SHIFT START</span><span>+12H</span><span>+24H</span></div>
+                <div class="benchline-row"><strong>CNC</strong><div class="benchline-track"><i class="bench-bar bench-bar-green bench-bar-a"></i><i class="bench-bar bench-bar-blue bench-bar-b"></i><i class="bench-bar bench-bar-amber bench-bar-c"></i></div></div>
+                <div class="benchline-row"><strong>Assembly</strong><div class="benchline-track"><i class="bench-bar bench-bar-amber bench-bar-d"></i><i class="bench-bar bench-bar-coral bench-bar-e"></i><i class="bench-bar bench-bar-green bench-bar-f"></i></div></div>
+                <div class="benchline-row"><strong>Finishing</strong><div class="benchline-track"><i class="bench-bar bench-bar-blue bench-bar-g"></i><i class="bench-bar bench-bar-green bench-bar-h"></i></div></div>
+                <div class="benchline-legend"><span><i class="bench-dot bench-bar-green"></i> Orders</span><span>Machine timeline · due-date review</span></div>
+              </div>
+            </div>
+          </article>
+          <div class="project-details benchline-details">
+            <div><span class="detail-number">01</span><h4>Turn orders into a schedule</h4><p>CSV operations are arranged across shared machines while respecting their required sequence and the available planning window.</p></div>
+            <div><span class="detail-number">02</span><h4>Compare planning objectives</h4><p>Compare a faster schedule with alternatives that use modeled electricity prices or grid carbon intensity for the same workload.</p></div>
+            <div><span class="detail-number">03</span><h4>Make constraints reviewable</h4><p>Set working hours and machine downtime. Optional AI suggestions are reviewed before they become scheduling rules.</p></div>
+          </div>
           <article class="project-card grant-finder-card" id="foerder-finder">
             <div class="project-main">
-              <div class="project-kicker"><span>PROJECT 04</span><span>PUBLIC DATA / FUNDING / AI</span></div>
+              <div class="project-kicker"><span>PROJECT 05</span><span>PUBLIC DATA / FUNDING / AI</span></div>
               <h3>FörderFinder</h3>
               <p class="project-intro">A funding-programme finder for people and organisations exploring support for a project in Germany. Guided filters narrow the catalogue first; AI then helps explain a selected programme using its available source data.</p>
               <div class="project-tags"><span>FastAPI</span><span>React + TypeScript</span><span>OpenRouter</span><span>Docker</span><span>GitHub Actions</span></div>

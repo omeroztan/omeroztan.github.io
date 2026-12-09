@@ -63,6 +63,31 @@ a { color: inherit; text-decoration: none; }
 .project-card { display: grid; grid-template-columns: 1.03fr .97fr; overflow: hidden; border: 1px solid #dfe4dd; border-radius: 12px; background: #f7f6f1; }
 .routewise-card { margin-top: 64px; }
 .energy-card { margin-top: 64px; }
+.benchline-index { border-top-color: #b9855f; }
+.benchline-index .project-index-number { background: #f2e9df; color: #885d3f; }
+.benchline-card { margin-top: 64px; }
+.benchline-side { background: #f0ede6; }
+.benchline-diagram { width: 100%; padding: 19px; border: 1px solid #e0dfd5; border-radius: 9px; background: var(--white); box-shadow: 0 10px 28px #2443310a; }
+.benchline-axis { display: grid; grid-template-columns: 67px repeat(3, 1fr); gap: 5px; margin: 20px 0 9px; color: #9aa39b; font: 8px var(--mono); letter-spacing: .3px; }
+.benchline-row { display: grid; grid-template-columns: 67px 1fr; align-items: center; gap: 9px; margin-top: 11px; }
+.benchline-row > strong { color: #59675f; font-size: 10px; }
+.benchline-track { position: relative; height: 23px; overflow: hidden; border-left: 1px solid #e4e6df; border-radius: 3px; background: repeating-linear-gradient(90deg, transparent 0 calc(25% - 1px), #e8e9e3 calc(25% - 1px) 25%); }
+.bench-bar { position: absolute; top: 2px; bottom: 2px; border-radius: 3px; box-shadow: 0 2px 4px #25342b18; }
+.bench-bar-green { background: #648574; }
+.bench-bar-blue { background: #7189a2; }
+.bench-bar-amber { background: #b99f5c; }
+.bench-bar-coral { background: #c48561; }
+.bench-bar-a { left: 3%; width: 25%; }
+.bench-bar-b { left: 31%; width: 29%; }
+.bench-bar-c { left: 63%; width: 22%; }
+.bench-bar-d { left: 8%; width: 20%; }
+.bench-bar-e { left: 31%; width: 30%; }
+.bench-bar-f { left: 64%; width: 27%; }
+.bench-bar-g { left: 16%; width: 34%; }
+.bench-bar-h { left: 55%; width: 27%; }
+.benchline-legend { display: flex; justify-content: space-between; gap: 10px; margin-top: 19px; padding-top: 12px; border-top: 1px solid #e7e8e2; color: #7b8981; font-size: 9px; }
+.benchline-legend span:first-child { display: inline-flex; align-items: center; gap: 6px; }
+.bench-dot { width: 8px; height: 8px; border-radius: 2px; }
 .grant-finder-index { border-top-color: #6b95a1; }
 .grant-finder-index .project-index-number { background: #e7eef0; color: #476571; }
 .grant-finder-card { margin-top: 64px; }
@@ -192,6 +217,7 @@ a { color: inherit; text-decoration: none; }
   .project-card { grid-template-columns: 1fr; }
   .routewise-card { margin-top: 48px; }
   .energy-card { margin-top: 48px; }
+  .benchline-card { margin-top: 48px; }
   .grant-finder-card { margin-top: 48px; }
   .project-main { padding: 24px 20px 20px; }
   .project-main h3 { margin-top: 24px; font-size: 31px; }
