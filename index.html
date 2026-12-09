@@ -4,12 +4,12 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#f4f2ec" />
-    <meta name="description" content="Three projects by Omer Oztan: a document assistant, support-routing demo, and German electricity market data platform." />
+    <meta name="description" content="Four projects by Omer Oztan across applied AI, software, and data: a grant-funding finder, document assistant, support-routing demo, and electricity-market platform." />
     <title>Omer Oztan — Projects</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=project-index-3" />
+    <link rel="stylesheet" href="styles.css?v=project-index-4" />
   </head>
   <body>
     <header class="site-header">
@@ -70,6 +70,18 @@
               </div>
             </div>
           </article>
+          <article class="project-index-item grant-finder-index">
+            <span class="project-index-number">04</span>
+            <div class="project-index-copy">
+              <span class="project-index-type">PUBLIC DATA + AI-ASSISTED SEARCH</span>
+              <h2>FörderFinder</h2>
+              <p>Explore German funding programmes with guided filters and evidence-based AI assistance.</p>
+              <div class="project-index-links">
+                <a href="#foerder-finder">Explore project <span aria-hidden="true">↓</span></a>
+                <a href="https://foerderfinder.oztanomer.com" target="_blank" rel="noreferrer">Open live app <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
         </nav>
         <div class="hero-index"><span>PORTFOLIO / 2026</span><span>INDEPENDENT PROJECTS & EXPERIMENTS</span></div>
       </section>
@@ -79,7 +91,7 @@
           <div class="section-heading">
             <p class="eyebrow">01 — SELECTED PROJECTS</p>
             <h2>Useful systems,<br />made inspectable.</h2>
-            <p>Three independent projects across document intelligence, support triage, and electricity-market data. Each makes its workflow and evidence inspectable.</p>
+            <p>Four independent projects across applied AI, data engineering, and user-facing software. Each makes its workflow and evidence inspectable.</p>
           </div>
 
           <article class="project-card knowledge-card" id="company-knowledge">
@@ -173,6 +185,35 @@
             <div><span class="detail-number">01</span><h4>Refresh from the source</h4><p>SMARD chart data lands as timestamped Bronze blocks. The scheduled pipeline incrementally fetches new or refreshed blocks and rebuilds the analytical outputs.</p></div>
             <div><span class="detail-number">02</span><h4>Transform and validate</h4><p>Python standardizes the Silver datasets; dbt and DuckDB build the hourly fact table and run data checks; Python produces daily and negative-price marts.</p></div>
             <div><span class="detail-number">03</span><h4>Evaluate load forecasts</h4><p>The Forecast Lab compares rolling historical predictions with actual grid load. The experiments are exploratory, not operational forecasts or trading signals.</p></div>
+          </div>
+          <article class="project-card grant-finder-card" id="foerder-finder">
+            <div class="project-main">
+              <div class="project-kicker"><span>PROJECT 04</span><span>PUBLIC DATA / FUNDING / AI</span></div>
+              <h3>FörderFinder</h3>
+              <p class="project-intro">A funding-programme finder for people and organisations exploring support for a project in Germany. Guided filters narrow the catalogue first; AI then helps explain a selected programme using its available source data.</p>
+              <div class="project-tags"><span>FastAPI</span><span>React + TypeScript</span><span>OpenRouter</span><span>Docker</span><span>GitHub Actions</span></div>
+              <div class="project-links">
+                <a class="button button-coral" href="https://foerderfinder.oztanomer.com" target="_blank" rel="noreferrer">Explore the live app <span aria-hidden="true">↗</span></a>
+                <a class="text-link" href="https://github.com/omeroztan/hackaton_done_well" target="_blank" rel="noreferrer">View source on GitHub <span aria-hidden="true">↗</span></a>
+              </div>
+              <p class="fiction-note"><span>NOTE</span> Suggestions are a starting point, not confirmation of eligibility or a funding decision. The app links to the official programme sources.</p>
+            </div>
+            <div class="project-side grant-finder-side">
+              <div class="route-diagram grant-finder-diagram">
+                <div class="route-diagram-head"><span>HOW THE SHORTLIST WORKS</span><span>01 / 03</span></div>
+                <div class="grant-finder-steps">
+                  <div><span>01 · FILTER</span><strong>Location, applicant, topic</strong></div>
+                  <div><span>02 · CHECK</span><strong>Keep missing data visible</strong></div>
+                  <div><span>03 · EXPLAIN</span><strong>Ask about one programme</strong></div>
+                </div>
+                <p>Weekly catalogue refresh · source-linked programme details</p>
+              </div>
+            </div>
+          </article>
+          <div class="project-details grant-finder-details">
+            <div><span class="detail-number">01</span><h4>Filter before using AI</h4><p>Structured eligibility filters narrow the catalogue deterministically. AI receives only the selected programme and relevant profile details when a user asks a question.</p></div>
+            <div><span class="detail-number">02</span><h4>Show the available evidence</h4><p>Programme details, application information, contacts, and related links are displayed when the source provides them. Missing catalogue fields remain explicit.</p></div>
+            <div><span class="detail-number">03</span><h4>Keep the user in control</h4><p>Users can inspect the official programme page and verify requirements. The app explains possible relevance but never claims eligibility or submits an application.</p></div>
           </div>
         </div>
       </section>
